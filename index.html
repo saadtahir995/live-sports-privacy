@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LIVE Sports Privacy Policy</title>
+<meta name="description" content="Privacy policy for the LIVE Sports app, operated by GLOZION.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap">
+<style>
+  :root{
+    --bg:#f6f5f2;
+    --surface:#ffffff;
+    --fg:#1a1b1e;
+    --muted:#5e626b;
+    --line:#e4e2db;
+    --accent:#c77d12;
+    --accent-soft:#f4ead6;
+    --live:#e0362f;
+    --display:"Archivo","Segoe UI",system-ui,sans-serif;
+    --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c111b;
+      --surface:#121926;
+      --fg:#eef1f6;
+      --muted:#9aa7bd;
+      --line:#223049;
+      --accent:#f5a623;
+      --accent-soft:#2a2213;
+      --live:#ff5a4d;
+      color-scheme:dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.65;font-size:17px}
+  img{max-width:100%}
+  .wrap{
+    max-width:720px;margin:0 auto;
+    padding-left:max(20px,env(safe-area-inset-left,0px));
+    padding-right:max(20px,env(safe-area-inset-right,0px));
+    padding-block:0 72px;
+  }
+  header.brand{border-bottom:1px solid var(--line)}
+  .brand-inner{
+    max-width:720px;margin:0 auto;
+    padding-left:max(20px,env(safe-area-inset-left,0px));
+    padding-right:max(20px,env(safe-area-inset-right,0px));
+    padding-block:22px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .logo{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:.2px}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--live);box-shadow:0 0 0 4px color-mix(in srgb,var(--live) 22%,transparent)}
+  .logo .live{color:var(--accent)}
+  .logo .sports{color:var(--fg);font-weight:600}
+
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,6vw,42px);line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:44px 0 10px}
+  .meta{color:var(--muted);font-size:15px;margin:0 0 8px}
+  .lede{color:var(--muted);font-size:18px;margin:14px 0 0}
+
+  section{margin-top:40px}
+  h2{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.005em;margin:0 0 10px}
+  h2 .num{color:var(--accent);font-feature-settings:"tnum";margin-right:10px;font-size:16px;vertical-align:1px}
+  p{margin:0 0 14px;max-width:65ch}
+  a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+
+  .contact{
+    margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:22px 24px;
+  }
+  .contact h2{margin-top:0}
+  .email{
+    display:inline-block;font-family:var(--display);font-weight:700;font-size:18px;
+    color:var(--fg);background:var(--accent-soft);border:1px solid var(--line);
+    padding:7px 13px;border-radius:9px;margin-top:4px;user-select:all;
+  }
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  a:hover{opacity:.78}
+</style>
+</head>
+<body>
+
+<header class="brand">
+  <div class="brand-inner">
+    <span class="logo"><span class="dot" aria-hidden="true"></span><span class="live">LIVE</span> <span class="sports">Sports</span></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta">LIVE Sports, operated by GLOZION &middot; Last updated 14 October 2026</p>
+  <p class="lede">This policy explains how LIVE Sports handles information when you browse events, save favorites, and watch streams.</p>
+
+  <section>
+    <h2><span class="num">1</span>About this policy</h2>
+    <p>LIVE Sports is operated by GLOZION. This policy describes what information the app handles and why, and the limited role third-party event, image, and streaming services play when you use the app.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>What information do we collect?</h2>
+    <p>Your favorite event selections are saved on your device. The app does not ask you to create an account or provide your name, email address, or payment details. Its sports features do not request your contacts, camera, microphone, or precise location.</p>
+    <p>When you load listings or watch a stream, the third-party event, image, and streaming services receive your IP address, the content requested, and the request information needed to deliver their services.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>Why is this information used?</h2>
+    <p>Saved selections let you find your favorites again. Network request information is used to load event listings and images, authorize playback, and deliver video. The app does not send your favorites list to event or streaming services.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>Crash reports and diagnostics</h2>
+    <p>This version does not include Firebase Crashlytics or another automatic crash-reporting service added by the developer. Development builds may write playback diagnostics to device logs for troubleshooting. Event and streaming providers may keep their own service logs under their own policies.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>Cookies and local storage</h2>
+    <p>The app uses local storage to remember favorites. It does not add tracking cookies. Some channels open a provider-hosted web player or another app, which may use cookies, browser storage, or other identifiers under that provider&rsquo;s own privacy policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>Third-party disclosure</h2>
+    <p>The app does not sell or trade your saved favorites. Third-party event, image, and streaming services receive the connection and request information described above when you use their services, and their privacy practices apply to the information they receive. This version does not send crash data to Google Firebase.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>Advertising</h2>
+    <p>This version does not include an advertising SDK added by the developer and does not request an advertising identifier for that purpose. Streams, provider web players, and external apps may contain advertising controlled by their providers.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>Retention, security, and your choices</h2>
+    <p>Favorites stay on your device until you remove them or clear the app&rsquo;s storage. Device backups may restore app data. Clearing local data does not remove logs held by third-party providers. Some services use unencrypted connections, so information sent over those connections may be visible to others on the network.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span>Copyright concerns (DMCA)</h2>
+    <p>Live listings and streams are supplied by third-party services. For copyright concerns, contact us at <a href="mailto:info@glozion.com">info@glozion.com</a> and we will review the matter under the applicable notice procedure.</p>
+  </section>
+
+  <section class="contact">
+    <h2><span class="num">10</span>Contacting us</h2>
+    <p>For any questions about this policy or your information, contact GLOZION at:</p>
+    <span class="email">info@glozion.com</span>
+  </section>
+
+  <footer>
+    &copy; 2026 GLOZION &middot; LIVE Sports. Event and channel availability may change, and an internet connection is required to watch.
+  </footer>
+</main>
+
+</body>
+</html>
